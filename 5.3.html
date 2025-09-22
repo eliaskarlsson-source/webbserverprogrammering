@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registrering</title>
+  <style>
+    body { font-family: sans-serif; margin: 2rem; }
+    form { max-width: 420px; display: grid; gap: 0.75rem; }
+    label { display: grid; gap: 0.35rem; }
+    input[type="text"], input[type="email"], input[type="password"], input[type="number"] { padding: 0.5rem; font-size: 1rem; }
+    button { padding: 0.6rem 1rem; font-size: 1rem; cursor: pointer; }
+  </style>
+  </head>
+<body>
+  <h1>Registrering</h1>
+  <form method="POST" action="/register">
+    <label>
+      Namn
+      <input type="text" name="name" placeholder="Ditt namn" required>
+    </label>
+
+    <label>
+      E-post
+      <input type="email" name="email" placeholder="namn@example.com" required>
+    </label>
+
+    <label>
+      Lösenord
+      <input type="password" name="password" required>
+    </label>
+
+    <label>
+      Ålder
+      <input type="number" name="age" min="0" max="150" step="1" required>
+    </label>
+
+    <label style="display:flex; align-items:center; gap:0.5rem;">
+      <input type="checkbox" name="terms" value="yes" required>
+      Jag godkänner villkoren
+    </label>
+
+    <button type="submit">Skicka</button>
+  </form>
+</body>
+</html>
+
